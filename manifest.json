@@ -1,11 +1,11 @@
 {
-	"id": "sample-plugin",
-	"name": "Sample Plugin",
+	"id": "obsidian-simple-auto-tag",
+	"name": "Simple Auto Tag",
 	"version": "1.0.0",
-	"minAppVersion": "0.15.0",
-	"description": "Demonstrates some of the capabilities of the Obsidian API.",
-	"author": "Obsidian",
-	"authorUrl": "https://obsidian.md",
-	"fundingUrl": "https://obsidian.md/pricing",
+	"minAppVersion": "1.1.0",
+	"description": "Automatically adds tags where you forgot to put the pound sign, no AI necessary.",
+	"author": "jerryskye",
+	"authorUrl": "https://github.com/jerryskye",
+	"fundingUrl": "https://github.com/jerryskye",
 	"isDesktopOnly": false
 }
